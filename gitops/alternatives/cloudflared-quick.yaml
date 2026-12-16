@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: 
+    repoURL: https://github.com/axlmrie/cour.git
     targetRevision: HEAD
     path: gitops/cloudflared-quick
   destination:
