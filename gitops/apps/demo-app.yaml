@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: __REPO_URL__
+    repoURL: 
     targetRevision: HEAD
     path: gitops/demo-app
   destination:

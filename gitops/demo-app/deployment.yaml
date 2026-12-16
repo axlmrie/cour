@@ -23,7 +23,7 @@ spec:
               containerPort: 9898
           env:
             - name: PODINFO_UI_MESSAGE
-              value: "Bonjour depuis le cluster de __STUDENT_ID__"
+              value: "Bonjour depuis le cluster de "
             - name: PODINFO_UI_COLOR
               value: "#34577c"
           readinessProbe:
